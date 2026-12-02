@@ -6,8 +6,7 @@
 
 **AeroSim 2D** es un simulador interactivo de física en dos dimensiones enfocado en el estudio y visualización del **movimiento parabólico**. Está desarrollado íntegramente en **Java puro** (Swing y AWT/Graphics2D), sin librerías externas, pensado tanto para uso educativo como para servir de base en motores físicos 2D.
 
-> 📸 *(Tip: Sube una captura de pantalla del programa funcionando como `screenshot.png` en tu repo para que se vea aquí).*
-> ![Vista previa de AeroSim 2D](screenshot.png)
+![Vista previa de AeroSim 2D](Imagenes/AeroSim2D_Ejemplo.png)
 
 ---
 
@@ -24,9 +23,4 @@
 
 ## 🛠️ Requisitos e Instalación
 
-No necesitas instalar dependencias externas ni configurar frameworks: solo requiere tener **Java JDK 8 o superior** instalado.
-
-### 1. Clonar el repositorio
-```bash
-git clone https://github.com/TU-USUARIO/Aero-Sim_2D.git
-cd Aero-Sim_2D
+Tener **Java JDK 8 o superior** instalado.
