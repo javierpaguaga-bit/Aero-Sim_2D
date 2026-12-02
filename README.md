@@ -30,4 +30,5 @@ Tener **Java JDK 8 o superior** instalado.
 Descarga el archivo **AeroSim2D.java**, abre la carpeta donde se encuentra y ejecuta:
 
 javac AeroSim2D.java
+
 java AeroSim2D
